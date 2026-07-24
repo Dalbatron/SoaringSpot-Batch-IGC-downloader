@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 13px system-ui, sans-serif; width: 290px; padding: 12px; margin: 0; }
+  h1 { font-size: 14px; margin: 0 0 8px; }
+  button { width: 100%; padding: 8px; font-size: 13px; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  #info { margin: 8px 0; color: #444; }
+  #status { margin-top: 8px; white-space: pre-wrap; }
+  .err { color: #b00; }
+</style>
+</head>
+<body>
+  <h1>SoaringSpot Batch IGC Downloader</h1>
+  <div id="info">Checking page…</div>
+  <button id="go" disabled>Download tracks</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
